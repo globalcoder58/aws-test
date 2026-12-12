@@ -61,7 +61,7 @@ export const POST: RequestHandler = async ({ request }) => {
         type: 'KNOWLEDGE_BASE',
         knowledgeBaseConfiguration: {
           knowledgeBaseId: process.env.BEDROCK_KB_ID ?? '',
-         modelArn: 'arn:aws:bedrock:eu-central-1:864429128328:inference-profile/eu.amazon.nova-micro-v1:0',
+         modelArn: 'arn:aws:bedrock:eu-central-1:864429128328:inference-profile/eu.amazon.nova-lite-v1:0',
 
           retrievalConfiguration: {
             vectorSearchConfiguration: {
